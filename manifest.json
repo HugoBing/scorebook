@@ -1,7 +1,7 @@
 {
   "id": "Scorebook",
   "name": "Scorebook",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minAppVersion": "1.0.0",
   "description": "逐轮选择 1 到 5 分，每次点击立即写入评分记录。",
   "author": "提狐灌饼",
