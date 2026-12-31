@@ -166,11 +166,11 @@
 }
 
 .rating-view .rating-option-4 {
-  --rating-option-color: var(--color-blue, var(--interactive-accent));
+  --rating-option-color: var(--color-green, var(--interactive-accent));
 }
 
 .rating-view .rating-option-5 {
-  --rating-option-color: var(--color-green, var(--interactive-accent));
+  --rating-option-color: var(--color-blue, var(--interactive-accent));
 }
 
 .rating-view .rating-option-score {
@@ -303,11 +303,11 @@
 }
 
 .rating-analytics-bar.rating-option-4 {
-  background: var(--color-blue, var(--interactive-accent));
+  background: var(--color-green, var(--interactive-accent));
 }
 
 .rating-analytics-bar.rating-option-5 {
-  background: var(--color-green, var(--interactive-accent));
+  background: var(--color-blue, var(--interactive-accent));
 }
 
 .rating-analytics-table-wrap {

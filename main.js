@@ -664,11 +664,11 @@ class RatingPlugin extends Plugin {
       currentWaveNumber: null,
       waveStartNumber: 1,
       descriptions: {
-        1: '非常不满意，体验很差',
-        2: '不太满意，有待改进',
-        3: '一般，中规中矩',
-        4: '比较满意，整体不错',
-        5: '非常满意，体验极佳',
+        1: '完全不能理解',
+        2: '只能听懂少量词语或个别信息，整体理解困难',
+        3: '能听懂一半内容，部分意思明白，但仍有较多不理解',
+        4: '能理解主要内容，只有少量地方听不懂',
+        5: '全部内容都能理解，没有明显困难',
       },
     };
     const data = await this.loadData();
